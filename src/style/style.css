@@ -133,11 +133,12 @@ header nav a {
     flex-direction: column;
     gap: 11px;
     border-radius: 20px;
+    border: 0.5px solid transparent;
+    transition: 0.3s;
 }
 
 .card:hover{
     transform: scale(1.1);
-    transition: 0.3s;
     border: 0.5px solid var(--color-red);
 }
 .card h3{
