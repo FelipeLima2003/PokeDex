@@ -1,6 +1,7 @@
 const container = document.getElementById("container")
 
-fetch("https://pokeapi.co/api/v2/pokemon?limit=80")
+
+fetch("https://pokeapi.co/api/v2/pokemon?limit=20")
 .then(res => res.json())
 .then(data => {
         const listaDePokemons = data.results
